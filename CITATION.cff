@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use GLSAPP, please cite the associated paper."
+title: "GLSAPP: Global-local spatially aware preserving projection"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Tao
+  - family-names: Wang
+    given-names: Fang
+  - family-names: Zeng
+    given-names: Limin
+year: 2025
+license: MIT
+preferred-citation:
+  type: article
+  title: "Global-local spatially aware preserving projection for dimensionality reduction of hyperspectral images"
+  authors:
+    - family-names: Zhang
+      given-names: Tao
+    - family-names: Wang
+      given-names: Fang
+    - family-names: Zeng
+      given-names: Limin
+  journal: "Infrared Physics & Technology"
+  volume: 150
+  year: 2025
+  doi: 10.1016/j.infrared.2025.106014

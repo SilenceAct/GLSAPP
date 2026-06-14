@@ -1,0 +1,20 @@
+# Local datasets
+data/*.mat
+
+# Generated results
+results/
+outputs/
+figures/
+*.fig
+
+# MATLAB temporary files
+*.asv
+*.autosave
+slprj/
+
+# Local backup of the original research scripts
+legacy/
+
+# Operating system files
+.DS_Store
+Thumbs.db
